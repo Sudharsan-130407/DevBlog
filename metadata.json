@@ -1,0 +1,6 @@
+{
+  "name": "The Commonplace",
+  "description": "An independent editorial blogging platform with user accounts, rich long-form publishing, and reader commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
